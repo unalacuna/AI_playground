@@ -71,8 +71,12 @@ When Claude Code or another AI assistant operates in this repository:
 
 ```
 AI_playground/
-├── CLAUDE.md          # This file — AI assistant documentation
-└── (to be added)      # Source code, configs, scripts added as the project grows
+├── CLAUDE.md                    # This file — AI assistant documentation
+└── instagram-content-agent/     # Prototype agent extracting content from Instagram
+                                  # posts/reels (captions, comments, image/frame
+                                  # descriptions via Claude vision, audio transcripts
+                                  # via faster-whisper). See its README.md for setup,
+                                  # architecture, and legal/ToS caveats around scraping.
 ```
 
 This structure will be updated as directories and files are introduced.
